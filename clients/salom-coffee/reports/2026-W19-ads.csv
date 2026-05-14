@@ -1,0 +1,13 @@
+date_start,date_end,platform,campaign,ad_set,impressions,reach,clicks,ctr_pct,cpm_usd,cpc_usd,app_installs,store_visits,spent_usd
+2026-05-04,2026-05-10,instagram,app-launch-q2,reels-morning-takeaway,196420,104800,3510,1.79,2.78,0.16,158,0,546.00
+2026-05-04,2026-05-10,instagram,app-launch-q2,stories-loyalty-stars,102800,75400,1380,1.34,3.05,0.23,108,0,313.40
+2026-05-04,2026-05-10,instagram,spring-flat-white,reels-launch-creative,142600,84200,2940,2.06,2.96,0.14,72,0,422.10
+2026-05-04,2026-05-10,instagram,yunusabad-2-open,carousel-new-location,78400,59200,940,1.20,3.38,0.28,18,212,265.00
+2026-05-04,2026-05-10,instagram,loyalty-stars,reels-app-demo,124800,79100,1920,1.54,2.68,0.17,138,0,334.50
+2026-05-04,2026-05-10,tiktok,salom-vibes-ugc,paid-ugc-boost,182400,108200,3120,1.71,1.74,0.10,118,0,317.40
+2026-05-04,2026-05-10,tiktok,spring-flat-white,creator-spark-ads,98600,62400,1740,1.76,1.78,0.10,42,0,175.50
+2026-05-04,2026-05-10,telegram_ads,app-launch-q2,lifestyle-channels,201400,131600,1740,0.86,0.91,0.11,78,0,183.30
+2026-05-04,2026-05-10,telegram_ads,yunusabad-2-open,yunusabad-channels,71200,49800,820,1.15,0.85,0.07,14,84,60.50
+2026-05-04,2026-05-10,yandex_direct,app-launch-q2,search-coffee-near-me,44200,29100,1520,3.44,4.18,0.12,94,0,184.80
+2026-05-04,2026-05-10,yandex_direct,yunusabad-2-open,search-coffee-yunusabad,19400,13200,440,2.27,5.05,0.22,11,58,98.00
+2026-05-04,2026-05-10,yandex_direct,spring-flat-white,search-flat-white,14200,9800,380,2.68,4.85,0.18,8,0,68.80
